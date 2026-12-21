@@ -2,6 +2,7 @@
 
 I'm a Software Engineering Co-op student at McGill University. I like building things from scratch, making them run fast, and seeing people actually use them.
 
+I've interned at Morgan Stanley and Intact, and I'm joining Shopify in Winter 2027.
 
 ## Some Notable Projects
 
@@ -20,17 +21,11 @@ I worked on real-time firmware for the Thorondor Mk.II hybrid rocket as part of 
 
 **Built with:** C++, STM32
 
-## 💼 Experience
-
-- **Shopify**, Software Engineer Intern (incoming, Winter 2027)
-- **Intact**, AI Data Engineering Intern (Fall 2026): built a data reconciliation framework with Python and PySpark
-- **Morgan Stanley**, Technology Analyst Intern (Summer 2026): designed and developed a securities reference data retrieval tool in Scala and Python
-
 ## 🛠️ Tools I use
 
 - **Languages:** Java, Python, C++, TypeScript, JavaScript, SQL, Scala
 - **Frameworks:** Spring Boot, React, Next.js, PySpark
-- **Other:** AWS, Databricks, Terraform, Git
+- **Tools:** AWS, Databricks, Terraform, Git
 
 ## 📫 Say hi
 
